@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+<title id="title">SP engineering monogram</title><desc id="desc">The initials SP drawn on a subtle technical construction grid.</desc>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#d5e1e7" stroke-width=".7"/></pattern></defs>
+<rect x=".5" y=".5" width="239" height="239" rx="5" fill="#eef3f5" stroke="#c1d0d9"/><rect x="8" y="8" width="224" height="224" fill="url(#g)"/>
+<g fill="none" stroke="#a4bdcd" stroke-width=".9"><circle cx="120" cy="120" r="78" stroke-dasharray="3 4"/><path d="M24 120h192M120 24v192M41 41h158v158H41z" stroke-dasharray="3 5"/><path d="M14 29V14h15m182 0h15v15M14 211v15h15m182 0h15v-15"/></g>
+<g fill="none" stroke="#245c85" stroke-width="10" stroke-linecap="square" stroke-linejoin="round"><path d="M105 80H64v40h41v40H64M135 160V80h41v40h-41"/></g>
+<g fill="#52758c" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1"><text x="21" y="24">SP / 01</text><text x="219" y="220" text-anchor="end">ENGINEERING</text></g>
+</svg>
