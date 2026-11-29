@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">AI-first engineering lab schematic</title><desc id="desc">A conceptual drawing of AI orchestration, a 3D printer, an electronics bench, and a robotic manipulator.</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" stroke="#c9d6e0" stroke-width=".65"/></pattern><pattern id="large" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#grid)"/><path d="M100 0H0v100" stroke="#b8cad9" stroke-width=".9"/></pattern><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="m0 0 7 3.5L0 7" fill="#346b9b"/></marker></defs>
+<rect width="600" height="460" fill="#f2f6f8"/><rect width="600" height="460" fill="url(#large)"/>
+<g stroke="#a7bdce" stroke-width="1"><path d="M15 34V15h19M566 15h19v19M15 426v19h19M566 445h19v-19"/><path d="M30 64H570M30 392H570" stroke-dasharray="3 5"/></g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#52728e"><text x="30" y="28">SYSTEM / 01</text><text x="570" y="28" text-anchor="end">CONCEPTUAL · NTS</text></g>
+<g stroke="#346b9b" stroke-width="1.7"><rect x="195" y="50" width="210" height="82" rx="5" fill="#fafcff"/><rect x="211" y="65" width="36" height="49" rx="3"/><path d="M218 75h22m-22 9h22m-22 9h22"/><circle cx="220" cy="104" r="2" fill="#346b9b"/><circle cx="228" cy="104" r="2" fill="#346b9b"/><path d="M300 132v25H110v36M300 157v36m0-36h190v36" marker-end="url(#arr)"/><circle cx="300" cy="157" r="4" fill="#346b9b"/></g>
+<g fill="#16364e" font-family="system-ui,sans-serif"><text x="263" y="76" font-size="13" font-weight="700">HYBRID AI</text><text x="263" y="93" font-size="12">Cloud + local models</text><text x="263" y="109" font-size="11" fill="#52728e">MCP / Skills / Evals</text></g>
+<g stroke="#346b9b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<rect x="38" y="192" width="144" height="145" rx="5" fill="#fafcff"/>
+<path d="M66 290v-75h88v75H66zm6-7h76M72 222h76M110 222v18m-7 0h14l-7 11zM87 276l8-17h30l8 17zM95 265h30m-32 6h34"/>
+<path d="M72 295v5m76-5v5"/>
+<rect x="228" y="192" width="144" height="145" rx="5" fill="#fafcff"/>
+<rect x="255" y="220" width="90" height="72" rx="4"/><rect x="281" y="239" width="37" height="34" rx="2"/><path d="M288 234v5m11-5v5m11-5v5m-22 34v5m11-5v5m11-5v5M276 247h5m-5 9h5m-5 9h5m37-18h5m-5 9h5m-5 9h5M281 247h-13v-17m50 35h13v17"/><circle cx="263" cy="228" r="2"/><circle cx="337" cy="284" r="2"/>
+<rect x="418" y="192" width="144" height="145" rx="5" fill="#fafcff"/>
+<path d="M441 295h98m-79 0v-13h35v13M472 282v-17l-15-27m9-5 26 27v22m-30-51 39-17 8 10-37 19m37-19 10 10m0 0 11-1m-11 1-1 11"/>
+<circle cx="463" cy="237" r="7" fill="#fafcff"/><circle cx="488" cy="263" r="6" fill="#fafcff"/>
+<path d="M110 337v26h380v-26M300 337v53" stroke-dasharray="4 4"/>
+<rect x="147" y="390" width="306" height="40" rx="5" fill="#e4edf4"/>
+<path d="m166 409 5 5 9-11"/>
+</g>
+<g fill="#16364e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600" text-anchor="middle"><text x="110" y="314">FABRICATION</text><text x="300" y="314">ASSEMBLY</text><text x="490" y="314">ROBOTICS</text><text x="312" y="414">VALIDATE · VERIFY · APPROVE</text></g>
+<g fill="#52728e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" text-anchor="middle"><text x="110" y="327">CAD / G-CODE</text><text x="300" y="327">EVIDENCE / MCP</text><text x="490" y="327">HARDWARE / QA</text></g>
+</svg>
