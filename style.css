@@ -3,3 +3,8 @@
 @media(max-width:680px){.wrap{width:calc(100% - 32px)}.hero{grid-template-columns:minmax(0,1fr) 112px;gap:14px;padding:30px 0 22px}.identity{align-self:start;margin-top:18px}h1{font-size:clamp(33px,7vw,44px)}.role{font-size:17px}.intro{font-size:13px}.facts>div{display:block}.facts span{display:block;font-size:11px}.facts strong{font-size:20px}.expertise{grid-template-columns:1fr;gap:13px}.section{padding:22px 0}.project{padding:13px 12px;grid-template-columns:23px minmax(0,1fr);gap:8px 10px}.project-icon{width:23px;height:23px;align-self:start}.project-status{grid-column:2;justify-self:start}.footer{flex-wrap:wrap}.button{padding:7px 9px;min-height:38px;font-size:12px}.nav nav{gap:12px}.nav nav a{font-size:12px}.section h2{font-size:21px}}
 @media(max-width:390px){.hero{grid-template-columns:minmax(0,1fr) 84px;gap:9px}.identity{margin-top:24px}.brand{font-size:12px}.nav nav{gap:9px}.role{font-size:16px}.kicker{font-size:9px}.socials{gap:5px}.button{padding:7px 8px}.button .icon{width:15px;height:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Portrait: a restrained engineering-paper frame. */
+.portrait-frame{padding:8px;border:1px solid #bdccd5;border-radius:5px;background-color:#eef3f5;background-image:linear-gradient(#d7e2e8 1px,transparent 1px),linear-gradient(90deg,#d7e2e8 1px,transparent 1px);background-size:9px 9px}
+.portrait-frame img{display:block;aspect-ratio:1;object-fit:cover;border:1px solid #c0cbd1;border-radius:3px}
+@media(max-width:680px){.portrait-frame{padding:4px}}
